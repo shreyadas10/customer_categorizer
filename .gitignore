@@ -1,0 +1,15 @@
+*.npy
+*.pdb
+*.pyc
+*.pyd
+*.pyo
+*.tar
+*.tar.gz
+*.zip
+artifacts/*.csv
+artifacts/*.npy
+artifacts/application_train.csv
+data/
+logs/
+cust_cat/
+notebooks/data/
